@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "ef0d0738d9de94841b1b35267f58366a31f39bee31618cc92cf652a3888de109",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796635444.023909
+  },
+  "sifat": {
+    "password": "cc2cb7267946c18f4f361c885777c5fbd266eee50c1d820f5231b99117f00486",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1796635493.5223525
+  }
+}
